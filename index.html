@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Citation Notice Desk</title></head>
+<body><header><strong>C<span>↗</span> Citation Notice Desk</strong><div class="header-meta"><a class="built-on" href="https://genlayer.com/" target="_blank" rel="noopener noreferrer"><img src="/genlayer-mark-white.svg" width="20" height="20" alt="">Built on GenLayer</a><span class="chip">STUDIO DEV · 61997</span></div></header>
+<main><section class="hero"><p class="eyebrow">CITATION INTEGRITY / CROSSREF</p><h1>Follow the notice.<br>Check the reference.</h1><p>Audit whether a specific publisher or registry notice actually points to the DOI in your bibliography. Compare source labels and keep a history when the registry changes.</p></section>
+<div class="grid"><section class="panel"><p class="eyebrow">01 / EVIDENCE</p><h2>Compare two DOIs</h2>
+<label for="contract">Studio Dev contract address</label><input id="contract" placeholder="0x…" spellcheck="false">
+<label for="work">Cited work DOI</label><input id="work" spellcheck="false">
+<label for="notice">Update notice DOI</label><input id="notice" spellcheck="false">
+<div class="actions"><button id="conflict">Mixed labels</button><button id="correction">Clear correction</button><button id="wrong">Wrong work</button></div>
+<div class="actions"><button id="read" class="primary">Read finalized audit</button><button id="prepare">Estimate test fee</button><button id="send" class="primary" hidden>Open wallet confirmation</button><button id="check" hidden>Check finality</button></div><p role="status" id="status" aria-live="polite">Reads do not require a wallet.</p><div id="tx-slot"></div></section>
+<section class="panel"><p class="eyebrow">02 / IMMUTABLE RECORD</p><h2>Registry evidence</h2><p><button id="archive" type="button">View archived sample</button></p><div id="record" aria-live="polite"><p>No finalized audit loaded.</p></div>
+<div class="revision"><label for="rev">Historical revision</label><input id="rev" type="number" min="1" max="2147483647" placeholder="1"><button id="history">Read revision</button></div>
+<p class="caveat">An absent link is not an all-clear for the paper. Conflicting metadata requires human review. This app does not judge the validity of a study.</p></section></div></main><script type="module" src="/web/app.js"></script></body></html>
